@@ -31,7 +31,7 @@ umask 077
 
 ROOT="${ROOT:-/opt/three-ws}"
 DIR="${ROOT}/motion"
-REPO="${MOTION_REPO:-https://github.com/nirholas/three-ws-video-to-motion}"
+REPO="${MOTION_REPO:-https://github.com/threews/three-ws-video-to-motion}"
 NET="three-ws"
 API="motion-api"
 WORKER="motion-worker"

@@ -15,7 +15,7 @@ Field names, hints and checks are the ones in the form's own code (2026-12-19):
 | Organization handle | required; kebab-case, periods allowed (`^[a-z0-9]+([.-][a-z0-9]+)*$`) | three.ws |
 | Contact email | required, an email address | the owner's contact address (not kept in this repository) |
 | Logotype URL | required, http(s); hint: "1:1 SVG or PNG with background plate" | `https://motion.three.ws/static/icon-512.png` |
-| GitHub repository | required, `https://github.com/org/repo` (no `.git`) | `https://github.com/nirholas/three-ws-video-to-motion` |
+| GitHub repository | required, `https://github.com/org/repo` (no `.git`) | `https://github.com/threews/three-ws-video-to-motion` |
 | Website URL | optional | `https://motion.three.ws/` |
 | Description | optional | Turn a video of a person into game-ready 3D animation: GLB, BVH, loops and retargeting. |
 

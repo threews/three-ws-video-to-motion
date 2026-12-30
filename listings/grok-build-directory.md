@@ -7,7 +7,7 @@ grok-bot.directory, and a second submission with the same name or repository (fo
 
 ## Auto (GitHub), recommended
 
-Paste `https://github.com/nirholas/three-ws-video-to-motion` and press **Scan repo**. The scan reads (checked
+Paste `https://github.com/threews/three-ws-video-to-motion` and press **Scan repo**. The scan reads (checked
 against `parseGitHubPlugin` in cursor/community-plugins, the directory's own code):
 
 - the manifest `.cursor-plugin/plugin.json` (the scan does not read `.grok-plugin/`),

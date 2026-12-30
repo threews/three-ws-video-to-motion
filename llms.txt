@@ -16,29 +16,29 @@ Key facts:
 
 ## Docs
 
-- [README](https://github.com/nirholas/three-ws-video-to-motion/blob/main/README.md): overview, MCP tools, quick start, outputs, pipeline, measurements, FAQ
-- [Build notes](https://github.com/nirholas/three-ws-video-to-motion/blob/main/docs/BUILD-NOTES.md): design decisions, pose benchmark, test results, load test, reviews, known limits
-- [Configuration](https://github.com/nirholas/three-ws-video-to-motion/blob/main/docs/configuration.md): every environment variable for the API and the worker
-- [Runbook](https://github.com/nirholas/three-ws-video-to-motion/blob/main/docs/RUNBOOK.md): deploy, rollback, logs, clearing the queue, rotating keys
-- [Privacy](https://github.com/nirholas/three-ws-video-to-motion/blob/main/PRIVACY.md): what data is kept, where and for how long
-- [Game-animation skill](https://github.com/nirholas/three-ws-video-to-motion/blob/main/skills/game-animation/SKILL.md): importing the GLB and BVH into Unity, Unreal Engine, Godot, three.js and Blender
-- [NOTICE](https://github.com/nirholas/three-ws-video-to-motion/blob/main/NOTICE): third-party licenses
+- [README](https://github.com/threews/three-ws-video-to-motion/blob/main/README.md): overview, MCP tools, quick start, outputs, pipeline, measurements, FAQ
+- [Build notes](https://github.com/threews/three-ws-video-to-motion/blob/main/docs/BUILD-NOTES.md): design decisions, pose benchmark, test results, load test, reviews, known limits
+- [Configuration](https://github.com/threews/three-ws-video-to-motion/blob/main/docs/configuration.md): every environment variable for the API and the worker
+- [Runbook](https://github.com/threews/three-ws-video-to-motion/blob/main/docs/RUNBOOK.md): deploy, rollback, logs, clearing the queue, rotating keys
+- [Privacy](https://github.com/threews/three-ws-video-to-motion/blob/main/PRIVACY.md): what data is kept, where and for how long
+- [Game-animation skill](https://github.com/threews/three-ws-video-to-motion/blob/main/skills/game-animation/SKILL.md): importing the GLB and BVH into Unity, Unreal Engine, Godot, three.js and Blender
+- [NOTICE](https://github.com/threews/three-ws-video-to-motion/blob/main/NOTICE): third-party licenses
 
 ## Source
 
-- [src/v2m/cli.py](https://github.com/nirholas/three-ws-video-to-motion/blob/main/src/v2m/cli.py): command line, capture a local video to files
-- [src/v2m/pipeline.py](https://github.com/nirholas/three-ws-video-to-motion/blob/main/src/v2m/pipeline.py): the capture pipeline from video to motion and quality report
-- [src/v2m/pose/blazepose.py](https://github.com/nirholas/three-ws-video-to-motion/blob/main/src/v2m/pose/blazepose.py): BlazePose GHUM 3D detector and landmark glue on LiteRT
-- [src/v2m/motion/solve.py](https://github.com/nirholas/three-ws-video-to-motion/blob/main/src/v2m/motion/solve.py): swing/twist solve onto the standard humanoid
-- [src/v2m/motion/loop.py](https://github.com/nirholas/three-ws-video-to-motion/blob/main/src/v2m/motion/loop.py): seamless loop window search and seam blending
-- [src/v2m/rigs/humanoid.py](https://github.com/nirholas/three-ws-video-to-motion/blob/main/src/v2m/rigs/humanoid.py): mapping any glTF/VRM skeleton onto humanoid bones
-- [src/v2m/rigs/retarget.py](https://github.com/nirholas/three-ws-video-to-motion/blob/main/src/v2m/rigs/retarget.py): retargeting, anchored root path and foot lock
-- [src/v2m/io/gltf.py](https://github.com/nirholas/three-ws-video-to-motion/blob/main/src/v2m/io/gltf.py) and [src/v2m/io/bvh.py](https://github.com/nirholas/three-ws-video-to-motion/blob/main/src/v2m/io/bvh.py): GLB and BVH readers and writers
-- [src/v2m/service/app.py](https://github.com/nirholas/three-ws-video-to-motion/blob/main/src/v2m/service/app.py): MCP server, tools, downloads, uploads and preview page
-- [src/v2m/service/ssrf.py](https://github.com/nirholas/three-ws-video-to-motion/blob/main/src/v2m/service/ssrf.py): SSRF-guarded downloads
+- [src/v2m/cli.py](https://github.com/threews/three-ws-video-to-motion/blob/main/src/v2m/cli.py): command line, capture a local video to files
+- [src/v2m/pipeline.py](https://github.com/threews/three-ws-video-to-motion/blob/main/src/v2m/pipeline.py): the capture pipeline from video to motion and quality report
+- [src/v2m/pose/blazepose.py](https://github.com/threews/three-ws-video-to-motion/blob/main/src/v2m/pose/blazepose.py): BlazePose GHUM 3D detector and landmark glue on LiteRT
+- [src/v2m/motion/solve.py](https://github.com/threews/three-ws-video-to-motion/blob/main/src/v2m/motion/solve.py): swing/twist solve onto the standard humanoid
+- [src/v2m/motion/loop.py](https://github.com/threews/three-ws-video-to-motion/blob/main/src/v2m/motion/loop.py): seamless loop window search and seam blending
+- [src/v2m/rigs/humanoid.py](https://github.com/threews/three-ws-video-to-motion/blob/main/src/v2m/rigs/humanoid.py): mapping any glTF/VRM skeleton onto humanoid bones
+- [src/v2m/rigs/retarget.py](https://github.com/threews/three-ws-video-to-motion/blob/main/src/v2m/rigs/retarget.py): retargeting, anchored root path and foot lock
+- [src/v2m/io/gltf.py](https://github.com/threews/three-ws-video-to-motion/blob/main/src/v2m/io/gltf.py) and [src/v2m/io/bvh.py](https://github.com/threews/three-ws-video-to-motion/blob/main/src/v2m/io/bvh.py): GLB and BVH readers and writers
+- [src/v2m/service/app.py](https://github.com/threews/three-ws-video-to-motion/blob/main/src/v2m/service/app.py): MCP server, tools, downloads, uploads and preview page
+- [src/v2m/service/ssrf.py](https://github.com/threews/three-ws-video-to-motion/blob/main/src/v2m/service/ssrf.py): SSRF-guarded downloads
 
 ## Optional
 
-- [Pose benchmark data](https://github.com/nirholas/three-ws-video-to-motion/blob/main/docs/benchmarks/pose-2026-12-19.json): raw rows behind the CPU cost table
-- [Listings](https://github.com/nirholas/three-ws-video-to-motion/tree/main/listings): directory and marketplace listings, screenshots and demo video
-- [AGENTS.md](https://github.com/nirholas/three-ws-video-to-motion/blob/main/AGENTS.md): instructions for AI coding agents working in this repo
+- [Pose benchmark data](https://github.com/threews/three-ws-video-to-motion/blob/main/docs/benchmarks/pose-2026-12-19.json): raw rows behind the CPU cost table
+- [Listings](https://github.com/threews/three-ws-video-to-motion/tree/main/listings): directory and marketplace listings, screenshots and demo video
+- [AGENTS.md](https://github.com/threews/three-ws-video-to-motion/blob/main/AGENTS.md): instructions for AI coding agents working in this repo

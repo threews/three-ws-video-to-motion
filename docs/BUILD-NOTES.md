@@ -8,7 +8,7 @@ the commands that produced them, the protocol checks, the reviews and the live r
 ### D1. A separate repository, not part of `three-ws-motion`
 `nirholas/three-ws-motion` is a different product (text or a Motion Score to a three.js AnimationClip), and
 `nirholas/three-ws-mocap` is a clip-store package. Building inside either would mix products, so the service has its
-own repository, `nirholas/three-ws-video-to-motion`, created on 2026-12-18.
+own repository, `threews/three-ws-video-to-motion`, created on 2026-12-18.
 
 ### D2. Pose runtime: BlazePose GHUM 3D models on the LiteRT interpreter, our own glue (no MediaPipe runtime)
 Evidence (2026-12-18, on the build machine):

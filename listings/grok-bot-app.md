@@ -10,7 +10,7 @@ form tells the two apart by itself.
 
 ## Route A (recommended): the GitHub repository
 
-Paste `https://github.com/nirholas/three-ws-video-to-motion`. The directory reads the repository the way
+Paste `https://github.com/threews/three-ws-video-to-motion`. The directory reads the repository the way
 grok-build.directory does and lists one app with two parts: the `video-to-motion` remote MCP server (from
 `mcp.json` / `.mcp.json`) and the `game-animation` skill (`skills/game-animation/SKILL.md`). Name, description,
 logo, homepage, license and keywords come from `.cursor-plugin/plugin.json` and cannot be typed in this form:

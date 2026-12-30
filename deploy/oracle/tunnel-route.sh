@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# Copied unchanged from nirholas/three.ws deploy/oracle/tunnel-route.sh (same owner).
+# Copied unchanged from threews/three.ws deploy/oracle/tunnel-route.sh (same owner).
 #
 # Give a container on the server its own public hostname on the site's Cloudflare
 # Tunnel: add an ingress rule (hostname -> service) to the tunnel's remote config
